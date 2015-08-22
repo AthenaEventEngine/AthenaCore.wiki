@@ -35,6 +35,5 @@ L2J-EventEngine is a professional **Lineage II Java Event Engine**, fully writte
 
 ### Tutorials:
 
-• Create an event.
-
+• Create an event.<br1>
 • Setup Eclipse.
