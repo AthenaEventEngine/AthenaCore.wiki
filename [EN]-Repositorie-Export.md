@@ -1,6 +1,6 @@
 ## 1.- Add the repositories:
 
-* Donwload java project (https://github.com/u3games/L2J_EventEngine/archive/master.zip):
+* Donwload java project [https://github.com/u3games/L2J_EventEngine/archive/master.zip](L2J_EventEngine):
 
 ![](http://i.imgur.com/7qS7l32.png)
 
