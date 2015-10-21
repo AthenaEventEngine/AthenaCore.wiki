@@ -4,6 +4,8 @@
 
 ![](http://i.imgur.com/Xhf4NsV.png)
 
+* Add the following Git https://github.com/u3games/L2J_EventEngine.git URL or import java project:
+
 ![](http://i.imgur.com/3NXHLGE.png)
 
 ## 2.- Export proyect:
