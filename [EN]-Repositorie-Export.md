@@ -1,15 +1,23 @@
 ## 1.- Add the repositories:
 
+* Donwload java project (https://github.com/u3games/L2J_EventEngine/archive/master.zip):
+
+![](http://i.imgur.com/7qS7l32.png)
+
 * Add new java project:
 
 ![](http://i.imgur.com/Xhf4NsV.png)
 
-* Add the following Git https://github.com/u3games/L2J_EventEngine.git URL
-* Or donwload java project (https://github.com/u3games/L2J_EventEngine/archive/master.zip):
+* Select downloaded project:
 
 ![](http://i.imgur.com/3NXHLGE.png)
 
-## 2.- Export proyect:
+## 2.- Configuration:
+
+* Add project core, example [https://github.com/L2J/L2J_Server/wiki/Setup-Eclipse#add-the-repositories](L2J_Server).
+* Add "Lib" --> /L2J_Server/dist/libs/mmocore.jar
+
+## 3.- Export proyect:
 
 ![](http://i.imgur.com/x9hp6qq.png)
 
