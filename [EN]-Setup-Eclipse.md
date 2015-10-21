@@ -48,16 +48,6 @@ In computer programming, Eclipse is an integrated development environment (IDE).
 
 ![](https://camo.githubusercontent.com/140c85a1f48b8ff053cf1fbd81bc5402abf566c6/687474703a2f2f7777772e6c326a7365727665722e636f6d2f66696c65732f696d616765732f65636c697073652f6a646b2f45636c697073654a444b385f352e706e67)
 
-## 4.- Add the repositories:
-
-* Add new java project:
-
-![](http://i.imgur.com/Xhf4NsV.png)
-
-![](http://i.imgur.com/3NXHLGE.png)
-
-......
-
 
 
 
