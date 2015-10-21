@@ -5,7 +5,7 @@
 ![](http://i.imgur.com/Xhf4NsV.png)
 
 * Add the following Git https://github.com/u3games/L2J_EventEngine.git URL
-* Or import java project (Example: download with tortoise):
+* Or donwload java project (https://github.com/u3games/L2J_EventEngine/archive/master.zip):
 
 ![](http://i.imgur.com/3NXHLGE.png)
 
