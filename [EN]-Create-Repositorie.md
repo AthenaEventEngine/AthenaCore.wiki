@@ -16,7 +16,10 @@
 
 ## 2.- Configuration:
 
-* Add project core, example [https://github.com/L2J/L2J_Server/wiki/Setup-Eclipse#add-the-repositories](L2J_Server).
+* Add project core, example:
+
+--> https://github.com/L2J/L2J_Server/wiki/Setup-Eclipse#add-the-repositories
+
 * Add "Lib" --> /L2J_Server/dist/libs/mmocore.jar
 
 ## 3.- Export proyect:
