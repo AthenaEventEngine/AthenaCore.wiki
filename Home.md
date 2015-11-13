@@ -37,7 +37,7 @@ L2J-EventEngine is a professional **Lineage II Java Event Engine**, fully writte
 • Effects for Events (protection, visual skill, invisible, ).<br>
 • Mini Events.<br>
 • A Html to statistics at the end of each event.<br>
-• Mode Espectador in the event.<br>
+• Espectator mode in the event.<br>
 • Support Community board.<br>
 
 ### Tutorials:
