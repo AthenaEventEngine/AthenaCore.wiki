@@ -8,7 +8,7 @@ This engine is very simple to install. In a few minutes, you'll have the Event E
 
 ### **Steps**
 
-1. To start, you must download the neccesary files. Go to [Releases](https://github.com/u3games/L2J_EventEngine/releases), search the last release and download the .rar (for example, EventEngine.Alpha2.v1.rar). Now, we called the .rar like **EventEngine.rar**
+1. To start, you must download the neccesary files. Go to [Releases](https://github.com/u3games/L2J_EventEngine/releases), search the last one and download the .rar (for example, EventEngine.Alpha2.v1.rar). Now, we called the .rar like **EventEngine.rar**
 2. Open **EventEngine.rar**, go to 'libs' folder and copy L2J_EventEngine.jar. Paste it inside 'dist/libs' in _L2J_Server_ project.
 3. Inside _L2J_Server_ project, run gradlew.bat to compile the project (also, you can do it with IDE, it's your choice). We need this to get a l2jserver.jar that knows the engine. Inside 'build/distributions' will appear the last compilation. Open it.
 4. Inside your server folder, go to 'game', delete l2jserver.jar and paste the new l2jserver.jar that is inside the last build.
