@@ -42,7 +42,7 @@ L2J-EventEngine is a professional **Lineage II Java Event Engine**, fully writte
 
 ### Tutorials:
 
-• [[ENG] How-to-setup](https://github.com/u3games/L2J_EventEngine/wiki/%5BENG%5D-How-to-setup)
-• [[ESP] Instalación](https://github.com/u3games/L2J_EventEngine/wiki/%5BES%5D-Instalaci%C3%B3n)
-• [[ENG] Create repository](https://github.com/u3games/L2J_EventEngine/wiki/%5BEN%5D-Create-Repositorie)
-• [[ENG] Setup Eclipse](https://github.com/u3games/L2J_EventEngine/wiki/%5BEN%5D-Setup-Eclipse)
+• [[ENG] How-to-setup](https://github.com/u3games/L2J_EventEngine/wiki/%5BENG%5D-How-to-setup)<br>
+• [[ESP] Instalación](https://github.com/u3games/L2J_EventEngine/wiki/%5BES%5D-Instalaci%C3%B3n)<br>
+• [[ENG] Create repository](https://github.com/u3games/L2J_EventEngine/wiki/%5BEN%5D-Create-Repositorie)<br>
+• [[ENG] Setup Eclipse](https://github.com/u3games/L2J_EventEngine/wiki/%5BEN%5D-Setup-Eclipse)<br>
