@@ -1,4 +1,4 @@
-This engine is very simple to install.
+This engine is very simple to install. In a few minutes, you'll have the Event Engine working. Let's go!
 
 ### **Requirements**
 
