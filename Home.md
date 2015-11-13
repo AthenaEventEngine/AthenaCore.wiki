@@ -5,35 +5,44 @@ L2J-EventEngine is a professional **Lineage II Java Event Engine**, fully writte
 
 ### Basic Features of the engine:
 
-• Individual properties and complete configuration for each event (teams, rewards, ..).<br>
-• Updating of all licenses of the emulator.<br>
-• Npc States with logic (waiting --> voting, waiting --> register, waiting --> start!).<br>
-• Administration Panel. (Start/stop the auto-run, start and cancel events, change properties,..)<br>
-• Multilanguage support. (Missing admin-general button.)<br>
-• Say npc message setting (global/near npc message).<br>
-• Anti-Dual Box protection.<br>
+• No L2J core modifications!<br>
+• Most common events implemented (Team vs Team, Capture the flag and All vs All).<br>
+• Individual properties and complete configuration for each event.<br>
+• Teams support: you can set more than two teams per event.<br>
+• Voting support.<br>
+• Multilanguage support.<br>
 • Automatic message kill.<br>
 • Reward for kill (items, pvp and fame points).<br>
 • Scheme buffer.<br>
-• More than two teams, configurable in admin panel.<br>
+• Multiple scenarios.<br>
+
+### Events ready to use:
+
+• Capture the Flag.<br>
+• Team vs Team.<br>
+• All vs All.<br>
+
+
+### Events in construction:
+
+• Survive (Mobs).<br>
+• One vs One.<br>
+• Siege War.
+
+### Todo
+
+• Anti-Dual Box protection.<br>
+• Anti-Afk control.<br>
+• Administration Panel. (Start/stop the auto-run, start and cancel events, change properties,..)<br>
 • Effects for Events (protection, visual skill, invisible, ).<br>
 • Mini Events.<br>
-• Improve listenerOnUseItem and listenerOnLogin.<br>
-• Multiple scenarios.<br>
 • A Html to statistics at the end of each event.<br>
 • Mode Espectador in the event.<br>
 • Support Community board.<br>
 
-### Events List:
-
-• Capture the Flag.<br>
-• Team vs Team.<br>
-• Survive (Mobs).<br>
-• One vs One.<br>
-• All vs All.<br>
-• Siege War.
-
 ### Tutorials:
 
-• Create an event.<br>
-• Setup Eclipse.
+• [[ENG] How-to-setup](https://github.com/u3games/L2J_EventEngine/wiki/%5BENG%5D-How-to-setup)
+• [[ESP] Instalación](https://github.com/u3games/L2J_EventEngine/wiki/%5BES%5D-Instalaci%C3%B3n)
+• [[ENG] Create repository](https://github.com/u3games/L2J_EventEngine/wiki/%5BEN%5D-Create-Repositorie)
+• [[ENG] Setup Eclipse](https://github.com/u3games/L2J_EventEngine/wiki/%5BEN%5D-Setup-Eclipse)
