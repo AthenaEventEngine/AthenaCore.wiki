@@ -15,6 +15,7 @@ L2J-EventEngine is a professional **Lineage II Java Event Engine**, fully writte
 • Reward for kill (items, pvp and fame points).<br>
 • Scheme buffer.<br>
 • Multiple scenarios.<br>
+• Anti-Afk control.<br>
 
 ### Events ready to use:
 
@@ -32,13 +33,13 @@ L2J-EventEngine is a professional **Lineage II Java Event Engine**, fully writte
 ### Todo
 
 • Anti-Dual Box protection.<br>
-• Anti-Afk control.<br>
 • Administration Panel. (Start/stop the auto-run, start and cancel events, change properties,..)<br>
 • Effects for Events (protection, visual skill, invisible, ).<br>
 • Mini Events.<br>
 • A Html to statistics at the end of each event.<br>
 • Espectator mode in the event.<br>
 • Support Community board.<br>
+• More events.<br>
 
 ### Tutorials:
 
