@@ -1,7 +1,7 @@
 ## Welcome to the L2J Event Engine wiki!
 
 L2J-EventEngine is a professional **Lineage II Java Event Engine**, fully written in Java.<br>
-**Authors:** Fissban, Zephyr, Sacrifice78 and U3Games.
+**Authors:** Zephyr, Sacrifice78, Fissban and U3Games.
 
 ### Basic Features of the engine:
 
