@@ -17,6 +17,7 @@ L2J-EventEngine is a professional **Lineage II Java Event Engine**, fully writte
 • Multiple scenarios.<br>
 • Anti-Afk control.<br>
 • Anti-Dual Box protection.<br>
+• Spawn protection.<br>
 
 ### Events ready to use:
 
