@@ -3,7 +3,7 @@ Una de las virtudes de este EventEngine es que es muy sencillo de instalar. Ver�
 ### **Requisitos**
 
 * Utilizar L2J Server
-* Tener la última versión del repositorio [L2J Server](https://github.com/L2J/L2J_Server/tree/master) (o al menos una de las últimas)
+* Tener la última versión del repositorio [L2J Server](https://bitbucket.org/l2jserver/l2j_server) (o al menos una de las últimas)
 * Tener un servidor instalado y listo para ejecutar
 
 ### **Pasos**
