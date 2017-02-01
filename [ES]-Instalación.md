@@ -16,7 +16,7 @@ Una de las virtudes de este EventEngine es que es muy sencillo de instalar. Ver�
 6. Ve a game/data/scripts.cfg y añade la línea custom/events/EventEngine/EventEngineStarter.java
 7. Ve a game/config y abre General.properties. Busca CustomNpcData y ponlo en true.
 8. Corre el servidor una vez. Chequea que no haya ningún error en consola para corroborar que el engine fue levantado.
-9. Ahora ve a game/eventengine/ y verás: una config y una carpeta events. La config es donde se encuentran todas las configuraciones del engine y la carpeta events es donde están los JARs y las configs de los eventos. Por default, se encuentra el TeamVsTeam.
+9. Ahora ve a game/eventengine/ y verás: una config y una carpeta events. La config es donde se encuentran todas las configuraciones del engine y la carpeta events es donde están los JARs y las configs de los eventos. Por default, se encuentra el Team vs Team, Capture the flag y All vs All.
 10. ¡Listo! El engine ya está instalado. Tan sólo spawnea el NPC 36600 para comenzar a usarlo. Recuerda que si tienes más eventos, tan sólo tienes que pegar el jar dentro de la carpeta events.
 
 ### **Opcional**
