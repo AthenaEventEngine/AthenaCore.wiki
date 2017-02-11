@@ -3,7 +3,7 @@ This engine is very simple to install. In a few minutes, you'll have the Event E
 ### **Requirements**
 
 * Use L2J Server
-* Have the last repository version of [L2J Server](https://github.com/L2J/L2J_Server/tree/master) (or at least, a version that uses gradle)
+* Have the last repository version of [L2J Server](https://bitbucket.org/l2jserver/l2j_server) (or at least, a version that uses gradle)
 * Have a server ready to run
 
 ### **Steps**
