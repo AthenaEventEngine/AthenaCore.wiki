@@ -19,7 +19,3 @@ This engine is very simple to install. In a few minutes, you'll have the Event E
 8. Run the server. Checkout if there is not error in console to confirm the engine was loaded fine.
 9. Now go to `game/eventengine/` and you'll see: a config file and an events folder. The config file is where all the engine base configurations appear and the events folder is where the JARs and events configs are placed. By default, it contains Team vs Team, Capture the flag and All vs All.
 10. Done! The engine is installed. Now, just run your server as usual and spawn the NPC 36600 to start! Remember if you have more events, just paste the JARs inside the events folder to be loaded.
-
-### **Optional**
-
-Inside **EventEngine.rar** there is a file named 'Diff_Server.diff'. It contains some changes to do manually inside L2J Core. That changes are not neccesary but recommended. However, the engine works fine without them.
