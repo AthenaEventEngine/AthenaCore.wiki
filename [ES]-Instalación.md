@@ -18,7 +18,3 @@ Una de las virtudes de este EventEngine es que es muy sencillo de instalar. Ver�
 8. Corre el servidor una vez. Chequea que no haya ningún error en consola para corroborar que el engine fue levantado.
 9. Ahora ve a game/eventengine/ y verás: una config y una carpeta events. La config es donde se encuentran todas las configuraciones del engine y la carpeta events es donde están los JARs y las configs de los eventos. Por default, se encuentra el Team vs Team, Capture the flag y All vs All.
 10. ¡Listo! El engine ya está instalado. Tan sólo spawnea el NPC 36600 para comenzar a usarlo. Recuerda que si tienes más eventos, tan sólo tienes que pegar el jar dentro de la carpeta events.
-
-### **Opcional**
-
-Dentro de **EventEngine.rar**, también aparece un archivo llamado Diff_Server.diff. El mismo contiene unos muy pocos cambios para hacer manualmente en el Core de L2J. Los mismos no son obligatorios pero son aconsejables. Sea como sea, el Engine funciona bien sin ellos.
