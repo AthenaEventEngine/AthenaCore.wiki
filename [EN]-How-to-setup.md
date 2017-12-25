@@ -14,7 +14,7 @@ This engine is very simple to install. In a few minutes, you'll have the Event E
 4. Inside your server folder, go to 'game', delete l2jserver.jar and paste the new l2jserver.jar that is inside the last build.
 5. Open again **EventEngine.rar** and extract the folders 'dist' and 'libs' inside your server folder.
 6. Go to `game/data/scripts.cfg` and add the next line
-`custom/events/EventEngine/EventEngineStarter.java`
+`custom/EventEngine/EventEngineStarter.java`
 7. Go to `game/config` and open _General.properties_. Search for *CustomNpcData* and turn it into *true*
 8. Run the server. Checkout if there is not error in console to confirm the engine was loaded fine.
 9. Now go to `game/eventengine/` and you'll see: a config file and an events folder. The config file is where all the engine base configurations appear and the events folder is where the JARs and events configs are placed. By default, it contains Team vs Team, Capture the flag and All vs All.
