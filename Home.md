@@ -26,13 +26,6 @@ Athena Event Engine is a professional **Lineage II Java Event Engine**, fully wr
 • All vs All.<br>
 
 
-### Events in construction:
-
-• Survive (Mobs).<br>
-• One vs One.<br>
-• Siege War.
-
-
 ***
 
 
